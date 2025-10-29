@@ -4,6 +4,82 @@
 # To create a release, dispatch the https://github.com/yt-dlp/yt-dlp/actions/workflows/release.yml workflow on master
 -->
 
+### 2025.10.29.031555
+
+#### Core changes
+- [Add logging back and fix imports](https://github.com/yt-dlp/yt-dlp/commit/e7249d894c93ab10f41773282e86238d24c4d234) by [pukkandan](https://github.com/pukkandan)
+- [Add quickjs support](https://github.com/yt-dlp/yt-dlp/commit/0ea4873979f161c4da7c298bc3511d8dbba84c90) by [pukkandan](https://github.com/pukkandan)
+- [Add quickjs to tests](https://github.com/yt-dlp/yt-dlp/commit/93a138f8bb50870a556ac387d82e0d858cc950bb) by [pukkandan](https://github.com/pukkandan)
+- [Adjust THIRD_PARTY_LICENSES](https://github.com/yt-dlp/yt-dlp/commit/9963c61fc3347e27526fe95c692454ce225f31c8) by [pukkandan](https://github.com/pukkandan)
+- [Adjust requirements in readme](https://github.com/yt-dlp/yt-dlp/commit/3060ea7f50462cfae9546bc25479dbda489fef52) by [pukkandan](https://github.com/pukkandan)
+- [Clear outdated script cache](https://github.com/yt-dlp/yt-dlp/commit/34595cae673addf210ed0b66b8aa8b36fecf093f) by [pukkandan](https://github.com/pukkandan)
+- [Deprioritize npm lib source in deno](https://github.com/yt-dlp/yt-dlp/commit/793a386c6779a2fe92f7d53f6d1f4ed713eba53a) by [pukkandan](https://github.com/pukkandan)
+- [Deprioritize quickjs](https://github.com/yt-dlp/yt-dlp/commit/4bc61786ae4aae83960f0df2941a22d18160064c) by [pukkandan](https://github.com/pukkandan)
+- [Document jsc_trace extractor arg](https://github.com/yt-dlp/yt-dlp/commit/bdecadcf432dfe9b6ed8ee11142c445e9ee7d6c9) by [pukkandan](https://github.com/pukkandan)
+- [Fix encoding for Windows](https://github.com/yt-dlp/yt-dlp/commit/665181db3cc2595f1301835de61701780c15c071) by [bashonly](https://github.com/bashonly)
+- [Fix version mismatch using bad version of script](https://github.com/yt-dlp/yt-dlp/commit/0735105f609335d2a898b73155c2e4a6e6e2a7b0) by [pukkandan](https://github.com/pukkandan)
+- [Have update_ejs.py update pyproject](https://github.com/yt-dlp/yt-dlp/commit/54704bcb9355a05bc2e096094451f428d002b366) by [pukkandan](https://github.com/pukkandan)
+- [I do not trust github's weird bash.exe](https://github.com/yt-dlp/yt-dlp/commit/f1c57b53290b6caa49ae4a014f3144f18483ae40) by [bashonly](https://github.com/bashonly)
+- [Improve QuickJS error messages](https://github.com/yt-dlp/yt-dlp/commit/42ac998aead350a8bb816d6ea52f553b1a2ea533) by [pukkandan](https://github.com/pukkandan)
+- [Merge branch 'yt-dlp:master' into feat/jsc-deno](https://github.com/yt-dlp/yt-dlp/commit/2eba8f856e6ad8882769abd511052358d8d8d176) by [pukkandan](https://github.com/pukkandan)
+- [Merge branch 'yt-dlp:master' into feat/jsc-deno](https://github.com/yt-dlp/yt-dlp/commit/b0801094f35c3e32d13af7b3195ecec6037595c3) by [pukkandan](https://github.com/pukkandan)
+- [Pass proxy and --no-check-certificate to bun](https://github.com/yt-dlp/yt-dlp/commit/076f875c2555faaa0401c506962d80ca577efda1) by [pukkandan](https://github.com/pukkandan)
+- [Pass proxy and --no-check-certificate to deno](https://github.com/yt-dlp/yt-dlp/commit/9fa6ab2a5bb72d8f1176ae175693906e0e98b172) by [pukkandan](https://github.com/pukkandan)
+- [Refactor bun proxy check](https://github.com/yt-dlp/yt-dlp/commit/88f150311e8cbd818bfd263be8ffdf3a2e57e909) by [pukkandan](https://github.com/pukkandan)
+- [Remove jsinterp provider](https://github.com/yt-dlp/yt-dlp/commit/3e12b9407a2d6bf69fe2b21b6102975027ed7d47) by [pukkandan](https://github.com/pukkandan)
+- [Remove obsolete binary source](https://github.com/yt-dlp/yt-dlp/commit/5b8d585ff654ea896946222ea83a98e67b925d2f) by [bashonly](https://github.com/bashonly)
+- [Rename class](https://github.com/yt-dlp/yt-dlp/commit/0d308134db332d51f6ddb0713e4ca217210a528a) by [pukkandan](https://github.com/pukkandan)
+- [Run unit tests on youtube ie changes](https://github.com/yt-dlp/yt-dlp/commit/e0c16c4c53386e65e5df97fa14a42cd7912530bb) by [pukkandan](https://github.com/pukkandan)
+- [Simplify jsc testing inputs](https://github.com/yt-dlp/yt-dlp/commit/18e8ae93ad2e5902a231efdd8b24fe66a46fe72a) by [pukkandan](https://github.com/pukkandan)
+- [Update license notice in readme](https://github.com/yt-dlp/yt-dlp/commit/50fa702cac0e9ac09a0986734dafb5a0f8b33a32) by [pukkandan](https://github.com/pukkandan)
+- [Update vendored `yt-dlp-ejs` to 0.2.0](https://github.com/yt-dlp/yt-dlp/commit/8b53531966692b933eebaa68965f64e4109ee317) by [pukkandan](https://github.com/pukkandan)
+- [Use `importlib.resources.files` api](https://github.com/yt-dlp/yt-dlp/commit/c88d6ed4634b8c7b964fc8a49ffdb8aa0c8a18fd) by [pukkandan](https://github.com/pukkandan)
+- [Use uniform terminology in release notes](https://github.com/yt-dlp/yt-dlp/commit/a21cc8adc7ea6a62cf31b77096c2ae246b19df08) by [pukkandan](https://github.com/pukkandan)
+- [`utils._jsruntime` version tuple improvements](https://github.com/yt-dlp/yt-dlp/commit/0216e91fbed386f56b904098cb99a160a0059230) by [bashonly](https://github.com/bashonly)
+- [add ScriptSource comments](https://github.com/yt-dlp/yt-dlp/commit/4b1f2f8d038004c488ec4b0362e509b98193e23c) by [bashonly](https://github.com/bashonly)
+- [add validation for --remote-components](https://github.com/yt-dlp/yt-dlp/commit/bce6693c74be5792740bcbf1efed7e2bc4b993de) by [pukkandan](https://github.com/pukkandan)
+- [autopep](https://github.com/yt-dlp/yt-dlp/commit/94aaa04aa2b1545d8110abe00665fda740ff3aee) by [bashonly](https://github.com/bashonly)
+- [fix](https://github.com/yt-dlp/yt-dlp/commit/43d9947a96eb326884aa9401104f3394f3431de1) by [pukkandan](https://github.com/pukkandan)
+- [fix imports (ruff)](https://github.com/yt-dlp/yt-dlp/commit/b9e4671281dda5e9acc8a4167229c2e0101769c2) by [bashonly](https://github.com/bashonly)
+- [pwsh strikes again](https://github.com/yt-dlp/yt-dlp/commit/5452c6b695e0e39ba90da7d87fcd79b240c958a9) by [pukkandan](https://github.com/pukkandan)
+- [tweak wording](https://github.com/yt-dlp/yt-dlp/commit/b660d0de5b74e5a65187335ca8a032ff63a6541c) by [pukkandan](https://github.com/pukkandan)
+- [update ejs to 0.2.1](https://github.com/yt-dlp/yt-dlp/commit/5ee244931224e25bc93dadf3539bb5190fbee754) by [bashonly](https://github.com/bashonly)
+- **makefile**
+    - [Fix `current-ejs-version` recipe](https://github.com/yt-dlp/yt-dlp/commit/46746edfcafc4980472819c9bca0969741b89cc2) by [bashonly](https://github.com/bashonly)
+    - [`ejs-all` => `all-extra`, `yt-dlp-with-ejs` => `yt-dlp-extra`](https://github.com/yt-dlp/yt-dlp/commit/dbfffb5dbf95a26a12a0c9a55fac70bff523064a) by [bashonly](https://github.com/bashonly)
+    - [add `yt-dlp.zip` to `clean-dist`](https://github.com/yt-dlp/yt-dlp/commit/b4c648144bd522e7de6b540230a909602814e0ce) by [bashonly](https://github.com/bashonly)
+
+#### Extractor changes
+- **googledrive**: [Rework extractor](https://github.com/yt-dlp/yt-dlp/commit/70f1098312fe53bc85358f7bd624370878b2fa28) ([#14746](https://github.com/yt-dlp/yt-dlp/issues/14746)) by [seproDev](https://github.com/seproDev)
+- **web.archive**: youtube: [Fix extractor](https://github.com/yt-dlp/yt-dlp/commit/d9e3011fd1c3a75871a50e78533afe78ad427ce3) ([#14753](https://github.com/yt-dlp/yt-dlp/issues/14753)) by [seproDev](https://github.com/seproDev)
+- **youtube**: [Partially revert temporary client workaround](https://github.com/yt-dlp/yt-dlp/commit/33678cbd6bfdfee427fc053ae524041a2ec0cbb4) by [bashonly](https://github.com/bashonly)
+
+#### Misc. changes
+- **build**
+    - [Collect data files for `yt_dlp_ejs`](https://github.com/yt-dlp/yt-dlp/commit/3cb04fcc293ad3202cb804acba090fc8660cc52e) by [bashonly](https://github.com/bashonly)
+    - [Fix license text in release notes](https://github.com/yt-dlp/yt-dlp/commit/937b84ddbd6f751c95e74f3c7ffb05f9fab33d5e) by [bashonly](https://github.com/bashonly)
+    - [Fix release notes](https://github.com/yt-dlp/yt-dlp/commit/a36fa2e26379a15841ab811bba84700f95a19df9) by [bashonly](https://github.com/bashonly)
+    - [Include `yt_dlp_ejs` in the `yt-dlp` zip bundle](https://github.com/yt-dlp/yt-dlp/commit/cbdb242c5268240113e8539092e45f437288473d) by [bashonly](https://github.com/bashonly)
+    - [Makefile needs to include `yt_dlp` *.js files in zip binary too](https://github.com/yt-dlp/yt-dlp/commit/96ecca69a99fed8c088a66f5a9ead9864dc1e899) by [bashonly](https://github.com/bashonly)
+    - [exclude markdown files from wheel](https://github.com/yt-dlp/yt-dlp/commit/cf3f140606a5356c8e5eab0a5f3702b663f42e2c) by [bashonly](https://github.com/bashonly)
+    - `Makefile`: [Always add entrypoint to zip last](https://github.com/yt-dlp/yt-dlp/commit/ef89f2e46010e4078720e9826c8bf71054f06426) by [bashonly](https://github.com/bashonly)
+- **ci**
+    - [Fix signature tests paths](https://github.com/yt-dlp/yt-dlp/commit/d532d24f743186135da695750b76a83ba431286f) by [bashonly](https://github.com/bashonly)
+    - [Only run download tests in challenge test pipeline](https://github.com/yt-dlp/yt-dlp/commit/c75b581f87bba828c3b5f7f6264f9c7017ebdb7d) by [pukkandan](https://github.com/pukkandan)
+    - [Run tests with Node 20.0](https://github.com/yt-dlp/yt-dlp/commit/25a0765e1daac7d6e76e52465afdc37632e6b667) by [bashonly](https://github.com/bashonly)
+    - [better debug output for challenge tests](https://github.com/yt-dlp/yt-dlp/commit/ab997486d763d0f88269d7af4499f24ccb58d90d) by [bashonly](https://github.com/bashonly)
+    - [do not install unnecessary deps for sig tests](https://github.com/yt-dlp/yt-dlp/commit/607828f1c04d1727b8c5b778f45462553a021f23) by [bashonly](https://github.com/bashonly)
+- **devscripts**
+    - [Improve `install_deps` script](https://github.com/yt-dlp/yt-dlp/commit/73922e66e437fb4bb618bdc119a96375081bf508) ([#14766](https://github.com/yt-dlp/yt-dlp/issues/14766)) by [bashonly](https://github.com/bashonly)
+    - `update_ejs`
+        - [add another assert](https://github.com/yt-dlp/yt-dlp/commit/43f942f88bdfc928796c63946d39d1adbb9f4d07) by [pukkandan](https://github.com/pukkandan)
+        - [add assert](https://github.com/yt-dlp/yt-dlp/commit/38683703b18b25970bf5abf8f771d2fbc94db360) by [pukkandan](https://github.com/pukkandan)
+        - [do not throw before the assert](https://github.com/yt-dlp/yt-dlp/commit/ac0f32c16a77b72c6ec5d8c1b61e114a736131b9) by [bashonly](https://github.com/bashonly)
+- **test**
+    - test_jsc
+        - [Add recent `main` variant JS tests](https://github.com/yt-dlp/yt-dlp/commit/56641044bf4e879aa17ab5b02ffc0db36886fca4) by [bashonly](https://github.com/bashonly)
+        - [Make it readable/maintainable](https://github.com/yt-dlp/yt-dlp/commit/b0e28d3230449d5c5d07b559ad774415adbec48a) by [bashonly](https://github.com/bashonly)
+
 ### 2025.10.22
 
 #### Important changes

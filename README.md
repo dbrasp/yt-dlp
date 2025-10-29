@@ -314,10 +314,10 @@ Tip: Use `CTRL`+`F` (or `Command`+`F`)  to search by keywords
     --no-update                     Do not check for updates (default)
     --update-to [CHANNEL]@[TAG]     Upgrade/downgrade to a specific version.
                                     CHANNEL can be a repository as well. CHANNEL
-                                    and TAG default to "stable" and "latest"
-                                    respectively if omitted; See "UPDATE" for
-                                    details. Supported channels: stable,
-                                    nightly, master
+                                    and TAG default to "dbrasp/yt-dlp" and
+                                    "latest" respectively if omitted; See
+                                    "UPDATE" for details. Supported channels:
+                                    stable, nightly, master
     -i, --ignore-errors             Ignore download and postprocessing errors.
                                     The download will be considered successful
                                     even if the postprocessing fails
@@ -372,8 +372,8 @@ Tip: Use `CTRL`+`F` (or `Command`+`F`)  to search by keywords
                                     with an optional path to the runtime
                                     location. This option can be used multiple
                                     times to enable multiple runtimes. Supported
-                                    runtimes: deno, node, bun. By default, only
-                                    "deno" runtime is enabled.
+                                    runtimes: deno, node, bun, quickjs. By
+                                    default, only "deno" runtime is enabled.
     --no-js-runtimes                Clear JavaScript runtimes to enable,
                                     including defaults and those provided by
                                     previous --js-runtimes
